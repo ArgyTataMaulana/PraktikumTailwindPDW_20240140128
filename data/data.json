@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "nama": "Espresso Origin",
+    "harga": "Rp 20.000",
+    "deskripsi": "Ekstraksi kopi murni dengan crema tebal.",
+    "gambar": "https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?w=400&q=80"
+  },
+  {
+    "id": 2,
+    "nama": "Caramel Macchiato",
+    "harga": "Rp 35.000",
+    "deskripsi": "Perpaduan espresso, susu vanilla, dan saus karamel.",
+    "gambar": "https://images.unsplash.com/photo-1485808191679-5f86510681a2?w=400&q=80"
+  },
+  {
+    "id": 3,
+    "nama": "Matcha Latte",
+    "harga": "Rp 32.000",
+    "deskripsi": "Teh hijau premium khas Jepang dengan susu segar.",
+    "gambar": "https://images.unsplash.com/photo-1515823662972-da6a2e4d3002?w=400&q=80"
+  }
+]
